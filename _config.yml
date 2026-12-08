@@ -4,13 +4,13 @@ span: span9
 title: eQuantum
 baseurl: /method
 repository: Chetabahana/method
-action: Chetabahana/attribute/actions/runs/16381088305
+action: Chetabahana/attribute/actions/runs/48168335008
 description: 
 
-#debug:
-#  dist: false
-#  compress: true
-#  shortcodes: true
+debug:
+  dist: false
+  compress: true
+  shortcodes: true
 
 lsi: false
 incremental: true
@@ -34,7 +34,6 @@ exclude:
   - Dockerfile
 
 plugins:
-  - jemoji
   - jekyll-gist
   - jekyll-avatar
   - jekyll-mentions
